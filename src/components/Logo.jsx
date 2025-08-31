@@ -50,6 +50,7 @@ const Logo = () => {
                 <h2>
                     <hr />   Wannder Adventure <hr />
                 </h2>
+               {/* comment */}
                 <div className="row mb-5">
                     
                     <div className="col-lg-4 col-md-6 col-12 image-column">
